@@ -1,0 +1,112 @@
+<svg viewBox="0 0 1280 320" xmlns="http://www.w3.org/2000/svg" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0a"/>
+      <stop offset="60%" style="stop-color:#111111"/>
+      <stop offset="100%" style="stop-color:#1a1208"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#c9a84c"/>
+      <stop offset="50%" style="stop-color:#f0d080"/>
+      <stop offset="100%" style="stop-color:#c9a84c"/>
+    </linearGradient>
+    <linearGradient id="linegrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#c9a84c;stop-opacity:0"/>
+      <stop offset="20%" style="stop-color:#c9a84c;stop-opacity:1"/>
+      <stop offset="80%" style="stop-color:#c9a84c;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#c9a84c;stop-opacity:0"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softglow">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="320" fill="url(#bg)"/>
+
+  <!-- Subtle grid lines -->
+  <g opacity="0.04" stroke="#c9a84c" stroke-width="0.5">
+    <line x1="0" y1="80" x2="1280" y2="80"/>
+    <line x1="0" y1="160" x2="1280" y2="160"/>
+    <line x1="0" y1="240" x2="1280" y2="240"/>
+    <line x1="320" y1="0" x2="320" y2="320"/>
+    <line x1="640" y1="0" x2="640" y2="320"/>
+    <line x1="960" y1="0" x2="960" y2="320"/>
+  </g>
+
+  <!-- Chart bars rising — visual motif -->
+  <g opacity="0.07" fill="#c9a84c">
+    <rect x="60" y="200" width="18" height="80"/>
+    <rect x="86" y="170" width="18" height="110"/>
+    <rect x="112" y="190" width="18" height="90"/>
+    <rect x="138" y="150" width="18" height="130"/>
+    <rect x="164" y="130" width="18" height="150"/>
+    <rect x="190" y="100" width="18" height="180"/>
+    <rect x="216" y="80" width="18" height="200"/>
+  </g>
+
+  <!-- Right side bars -->
+  <g opacity="0.07" fill="#c9a84c">
+    <rect x="1006" y="220" width="18" height="60"/>
+    <rect x="1032" y="180" width="18" height="100"/>
+    <rect x="1058" y="160" width="18" height="120"/>
+    <rect x="1084" y="130" width="18" height="150"/>
+    <rect x="1110" y="100" width="18" height="180"/>
+    <rect x="1136" y="70" width="18" height="210"/>
+    <rect x="1162" y="90" width="18" height="190"/>
+    <rect x="1188" y="60" width="18" height="220"/>
+  </g>
+
+  <!-- Top gold line -->
+  <rect x="0" y="0" width="1280" height="2" fill="url(#linegrad)" opacity="0.6"/>
+
+  <!-- Bottom gold line -->
+  <rect x="0" y="318" width="1280" height="2" fill="url(#linegrad)" opacity="0.6"/>
+
+  <!-- Center divider line -->
+  <rect x="300" y="60" width="1" height="200" fill="#c9a84c" opacity="0.15"/>
+
+  <!-- Left label — small caps category -->
+  <text x="640" y="90" text-anchor="middle" fill="#c9a84c" opacity="0.7"
+        font-family="'Courier New', monospace" font-size="11" letter-spacing="6" font-weight="400">
+    AUDIENCE INTELLIGENCE · SQL ANALYSIS · BILLBOARD HOT 100
+  </text>
+
+  <!-- Main title -->
+  <text x="640" y="178" text-anchor="middle"
+        fill="url(#gold)" filter="url(#softglow)"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="76" font-weight="700" letter-spacing="-1">
+    THE COMEBACK INDEX
+  </text>
+
+  <!-- Subtitle -->
+  <text x="640" y="222" text-anchor="middle"
+        fill="#888880" font-family="Georgia, serif"
+        font-size="15" letter-spacing="2" font-style="italic">
+    Chart Re-entries in the Streaming Era, 2010–2021
+  </text>
+
+  <!-- Horizontal rule under subtitle -->
+  <line x1="480" y1="238" x2="800" y2="238" stroke="#c9a84c" stroke-width="0.5" opacity="0.4"/>
+
+  <!-- Bottom byline -->
+  <text x="640" y="272" text-anchor="middle"
+        fill="#555550" font-family="'Courier New', monospace"
+        font-size="11" letter-spacing="4">
+    llyles97-cmyk · lylesmomportfolio.my.canva.site
+  </text>
+
+  <!-- Corner accents -->
+  <g stroke="#c9a84c" stroke-width="1" fill="none" opacity="0.3">
+    <polyline points="40,30 20,30 20,50"/>
+    <polyline points="1240,30 1260,30 1260,50"/>
+    <polyline points="40,290 20,290 20,270"/>
+    <polyline points="1240,290 1260,290 1260,270"/>
+  </g>
+</svg>
